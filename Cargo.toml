@@ -2,7 +2,7 @@
 name = "saorsa-pqc"
 version = "0.5.2"
 edition = "2021"
-authors = ["David Irvine <david@saorsalabs.com>"]
+authors = ["Saorsa Labs Ltd", "David Irvine <david@saorsalabs.com>"]
 license = "MIT OR Apache-2.0"
 description = "Post-Quantum Cryptography library for Saorsa Labs projects"
 homepage = "https://github.com/saorsa-labs/saorsa-pqc"

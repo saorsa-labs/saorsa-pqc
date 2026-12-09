@@ -592,6 +592,8 @@ This project is dual-licensed under:
 
 Choose whichever license works best for your use case.
 
+Copyright (c) 2025 Saorsa Labs Ltd
+
 ## 🙏 Acknowledgments
 
 This library builds upon the excellent work of:
