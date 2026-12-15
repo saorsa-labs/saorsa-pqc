@@ -280,7 +280,7 @@ pub fn get_info() -> LibraryInfo {
         },
         dependencies: DependencyVersionInfo {
             fips203_version: "0.4".to_string(), // Track major.minor for compatibility
-            fips204_version: "0.4".to_string(), // Track major.minor for compatibility
+            fips204_version: "0.5".to_string(), // Track major.minor for compatibility
             fips205_version: "0.4".to_string(), // Track major.minor for compatibility
             bincode_version: "2.0".to_string(), // Major version for compatibility tracking
             serde_version: "1.0".to_string(),   // Major version for compatibility tracking

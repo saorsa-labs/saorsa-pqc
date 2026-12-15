@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- Bumped `fips204` from `0.4` (`0.4.6`) to `0.5.1` to remediate
+  [RUSTSEC-2026-0682](https://rustsec.org/advisories/RUSTSEC-2026-0682)
+  (GHSA-qm6h-6xvj-x26r, possible 32-bit overflow in ML-DSA verification),
+  with committed ML-DSA-44/65/87 cross-version wire-compatibility fixtures
+  generated under `fips204 0.4.6`.
+
 ### Changed
 - Removed the unused `postcard` dependency and updated `rustix` and `tokio`
   in the lock file, reducing the `cargo audit`/`cargo deny` advisory ignores

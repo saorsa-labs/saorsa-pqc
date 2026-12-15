@@ -17,7 +17,7 @@ primitives, the underlying cryptographic operations depend on upstream implement
 | Crate | Version | FIPS Standard | Algorithm |
 |-------|---------|---------------|-----------|
 | `fips203` | 0.4.x | FIPS 203 | ML-KEM (Kyber) |
-| `fips204` | 0.4.x | FIPS 204 | ML-DSA (Dilithium) |
+| `fips204` | 0.5.x | FIPS 204 | ML-DSA (Dilithium) |
 | `fips205` | 0.4.x | FIPS 205 | SLH-DSA (SPHINCS+) |
 
 **Source:** [integritychain](https://github.com/integritychain) (NIST PQC reference implementations in Rust)
