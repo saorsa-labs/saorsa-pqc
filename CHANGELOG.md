@@ -7,14 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-15
+
 ### Security
 - Bumped `fips204` from `0.4` (`0.4.6`) to `0.5.1` to remediate
   [RUSTSEC-2026-0682](https://rustsec.org/advisories/RUSTSEC-2026-0682)
   (GHSA-qm6h-6xvj-x26r, possible 32-bit overflow in ML-DSA verification),
   with committed ML-DSA-44/65/87 cross-version wire-compatibility fixtures
-  generated under `fips204 0.4.6`.
+  generated under `fips204 0.4.6`. ML-DSA key and signature encodings and
+  verification results are unchanged between 0.4.6 and 0.5.1.
 
 ### Changed
+- Note for downstream users: the re-exported `ml_dsa_44`, `ml_dsa_65`,
+  `ml_dsa_87` modules and `dsa_traits` now come from `fips204` 0.5, which
+  removes the `Ph` enum (replaced by the `pre_hash` module) and changes the
+  `try_hash_sign*` / `hash_verify` signatures.
+- `get_info().dependencies.fips204_version` now reports `"0.5"`.
 - Removed the unused `postcard` dependency and updated `rustix` and `tokio`
   in the lock file, reducing the `cargo audit`/`cargo deny` advisory ignores
   from four to three (the RUSTSEC-2023-0089 `atomic-polyfill` ignore is gone).
