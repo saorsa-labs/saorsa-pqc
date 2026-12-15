@@ -49,7 +49,7 @@ fuzzing = []                  # Fuzzing tests (requires libfuzzer-sys)
 [dependencies]
 # NIST Post-Quantum Cryptography Standards
 fips203 = { version = "0.4", features = ["default-rng"] }  # ML-KEM (Kyber)
-fips204 = { version = "0.4", features = ["default-rng"] }  # ML-DSA (Dilithium)
+fips204 = { version = "0.5.1", features = ["default-rng"] }  # ML-DSA (Dilithium)
 fips205 = { version = "0.4", features = ["default-rng"] }  # SLH-DSA (SPHINCS+)
 
 # Symmetric encryption (quantum-resistant)

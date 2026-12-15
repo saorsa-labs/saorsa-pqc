@@ -184,7 +184,7 @@ A `|max_t| > 5` indicates non-constant-time behavior with high confidence.
 
 ### fips204 (ML-DSA)
 
-**Crate:** `fips204 v0.4`
+**Crate:** `fips204 v0.5`
 
 | Operation | CT Status | Notes |
 |-----------|-----------|-------|
