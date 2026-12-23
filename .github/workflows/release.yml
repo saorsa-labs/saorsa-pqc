@@ -223,7 +223,7 @@ jobs:
         # The following registry verification is the authoritative success gate.
         continue-on-error: true
         env:
-          CARGO_REGISTRY_TOKEN: ${{ secrets.CRATES_IO_TOKEN }}
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
         run: cargo publish --locked
 
       - name: Verify published crates.io artifact
